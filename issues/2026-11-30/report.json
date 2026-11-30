@@ -4,7 +4,7 @@
     "2026-11-30",
     "2026-12-06"
   ],
-  "generated_at": "2026-11-30T08:22:27",
+  "generated_at": "2026-11-30T08:27:27",
   "excluded_levels": [
     "junior_m"
   ],
@@ -20,6 +20,7 @@
     "assets/junior/fcdd0f18a0d7.jpg": 0.8743,
     "assets/kids/f3fb4197d3a9.jpg": 0.8657,
     "assets/kids/6dffd0353f56.jpg": 0.8087,
+    "assets/junior/3c6dfbed7bb7.jpg": 0.7691,
     "assets/times/b8326bc914fc.jpg": 0.7486,
     "assets/kids/fd7c0b9edd0c.jpg": 0.7366,
     "assets/junior/48162c03b939.jpg": 0.7172,
@@ -35,6 +36,7 @@
     "assets/kinder/ca9128f7dbb1.jpg": 0.5071,
     "assets/kinder/d4c9b2845282.jpg": 0.506,
     "assets/times/f80996fe5897.jpg": 0.4918,
+    "assets/times/33e587c8c996.jpg": 0.4712,
     "assets/times/47d533c688b3.jpg": 0.4619,
     "assets/junior/53b40ca996b1.jpg": 0.4602,
     "assets/times/f57376b69a95.jpg": 0.4357,
@@ -84,10 +86,11 @@
       "level": "junior",
       "title": "TOP NEWS JUNIOR",
       "quota": 8,
-      "found": 6,
+      "found": 7,
       "status": "short",
-      "message": "부족 2건 — 6/8건으로 조판",
+      "message": "부족 1건 — 7/8건으로 조판",
       "selected": [
+        "Life on Ice: Wintering in Antarctica",
         "Life After Suneung: What Comes Next?",
         "Why Teens Should Watch Their Caffeine Intake",
         "Fighting Back Against Concert Ticket Scalpers",
@@ -101,10 +104,11 @@
       "level": "times",
       "title": "TOP NEWS TIMES",
       "quota": 10,
-      "found": 9,
-      "status": "short",
-      "message": "부족 1건 — 9/10건으로 조판",
+      "found": 10,
+      "status": "ok",
+      "message": "규정 충족 (10/10)",
       "selected": [
+        "Fewer Cities Can Host Winter Olympics",
         "City Students Finding New Lessons in the Countryside",
         "A Christmas Tree Takes Years to Grow",
         "Why Vinyl Records Are Making a Comeback",
@@ -165,33 +169,33 @@
       "level": "junior",
       "title": "TOP NEWS JUNIOR",
       "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-11-30/TopNews_Junior_2026-11-30.pdf",
-      "pages": 8,
-      "expected_pages": 8,
+      "pages": 9,
+      "expected_pages": 9,
       "cover": "feature",
       "cover_feature": {
-        "page": 5,
-        "article_no": 4,
-        "title": "Holiday Deliveries Leave Mountains of Cardboard Waste",
-        "photo": "assets/junior/b36e87354838.jpg",
-        "score": 0.8961,
+        "page": 3,
+        "article_no": 2,
+        "title": "Life After Suneung: What Comes Next?",
+        "photo": "assets/junior/bf49f747c6f3.jpg",
+        "score": 0.9266,
         "forced": false
       },
       "photos_missing": 0,
       "error": null,
       "quota": 8,
-      "found": 6,
+      "found": 7,
       "quota_status": "short"
     },
     {
       "level": "times",
       "title": "TOP NEWS TIMES",
       "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-11-30/TopNews_Times_2026-11-30.pdf",
-      "pages": 11,
-      "expected_pages": 11,
+      "pages": 12,
+      "expected_pages": 12,
       "cover": "feature",
       "cover_feature": {
-        "page": 5,
-        "article_no": 4,
+        "page": 6,
+        "article_no": 5,
         "title": "Korea's Neighborhood Bathhouses Are Disappearing",
         "photo": "assets/times/b8326bc914fc.jpg",
         "score": 0.7486,
@@ -200,8 +204,8 @@
       "photos_missing": 0,
       "error": null,
       "quota": 10,
-      "found": 9,
-      "quota_status": "short"
+      "found": 10,
+      "quota_status": "ok"
     }
   ]
 }
