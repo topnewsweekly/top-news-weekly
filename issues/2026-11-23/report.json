@@ -1,0 +1,213 @@
+{
+  "week_monday": "2026-11-23",
+  "week_range": [
+    "2026-11-23",
+    "2026-11-29"
+  ],
+  "generated_at": "2026-11-30T09:07:59",
+  "excluded_levels": [
+    "junior_m"
+  ],
+  "cover_layouts": {
+    "kinder": "feature",
+    "kids": "feature",
+    "junior": "feature",
+    "times": "feature"
+  },
+  "photo_scores": {
+    "assets/kids/29695dda8675.jpg": 0.8766,
+    "assets/times/39ef7e6a7f98.jpg": 0.8529,
+    "assets/junior/27ad6a79926f.jpg": 0.8432,
+    "assets/times/003d72615580.jpg": 0.8273,
+    "assets/times/19dc226c88c9.jpg": 0.8072,
+    "assets/junior/ad70889329ea.jpg": 0.7844,
+    "assets/junior/fed4f878207f.jpg": 0.7766,
+    "assets/kinder/1c5fee674395.jpg": 0.7697,
+    "assets/junior/b9da909e2248.jpg": 0.7385,
+    "assets/kids/9ed9b8403179.jpg": 0.7349,
+    "assets/junior/2e41ecda3a79.jpg": 0.7231,
+    "assets/kinder/a8c8cd4faa96.jpg": 0.715,
+    "assets/kids/3f4cf068fbce.jpg": 0.7121,
+    "assets/times/c7d9b4c2e9c1.jpg": 0.7112,
+    "assets/kids/f934c9f6f997.jpg": 0.6988,
+    "assets/junior/b2ec2a4524fa.jpg": 0.6819,
+    "assets/times/8bf188c7f263.jpg": 0.6791,
+    "assets/junior/7bb11ed8dd95.jpg": 0.6626,
+    "assets/kids/adc3792a5d75.jpg": 0.6133,
+    "assets/times/c81e8ec3e8cf.jpg": 0.6053,
+    "assets/times/6ad8338b6f45.jpg": 0.5951,
+    "assets/junior/42fa5d649945.jpg": 0.5661,
+    "assets/kinder/9afdec025c3f.jpg": 0.5658,
+    "assets/times/217d7e2b170c.jpg": 0.5395,
+    "assets/kids/3ab5ede17e28.jpg": 0.5069,
+    "assets/times/49be4414408f.jpg": 0.409,
+    "assets/kinder/eba604d3cd08.jpg": 0.3074,
+    "assets/times/036ffea61c42.jpg": 0.2646
+  },
+  "format": {
+    "name": "tabloid",
+    "width_mm": 279,
+    "height_mm": 432,
+    "margin_mm": 13
+  },
+  "validation": [
+    {
+      "level": "kinder",
+      "title": "TOP NEWS KINDER",
+      "quota": 4,
+      "found": 4,
+      "status": "ok",
+      "message": "규정 충족 (4/4)",
+      "selected": [
+        "Why Are Tangerines Orange?",
+        "Why Do Zebras Have Black and White Stripes?",
+        "Where Do Frogs Go in Winter?",
+        "Why Does Frost Appear Outside?"
+      ],
+      "dropped": []
+    },
+    {
+      "level": "kids",
+      "title": "TOP NEWS KIDS",
+      "quota": 6,
+      "found": 6,
+      "status": "ok",
+      "message": "규정 충족 (6/6)",
+      "selected": [
+        "Why Do Your Hands Turn Red in the Cold?",
+        "Should You Feed Birds in Winter?",
+        "Winter Festivals Around the World",
+        "How Does a Microwave Heat Your Food?",
+        "Why Does the Sun Set Early in Winter?",
+        "Why Do Whales Sing?"
+      ],
+      "dropped": []
+    },
+    {
+      "level": "junior",
+      "title": "TOP NEWS JUNIOR",
+      "quota": 8,
+      "found": 8,
+      "status": "ok",
+      "message": "규정 충족 (8/8)",
+      "selected": [
+        "AI Textbooks Are Changing Korean Classrooms",
+        "Island Nations Demand Action at Climate Talks",
+        "Why More Teens Are Getting Turtle Neck",
+        "Why Fans Love Collecting Idol Photocards",
+        "Elderly Struggle With Restaurant Kiosks",
+        "Black Friday Deals Draw Global Online Shoppers",
+        "Why Winter Air Gets So Dirty",
+        "Older Workers Are Changing Their Neighborhoods"
+      ],
+      "dropped": []
+    },
+    {
+      "level": "times",
+      "title": "TOP NEWS TIMES",
+      "quota": 10,
+      "found": 10,
+      "status": "ok",
+      "message": "규정 충족 (10/10)",
+      "selected": [
+        "International Students Fill Seats at Regional Universities",
+        "When Too Many Marathons Crowd the Calendar",
+        "How Indie Bookshops Are Staying Alive",
+        "Apps Help Cut Food Waste Worldwide",
+        "Island Convenience Stores Fill a Bigger Role",
+        "When Ambulances Cannot Find an Open ER",
+        "How the Netherlands Holds Back the Sea",
+        "How Airports Track Your Luggage",
+        "Old Banners Get a Second Life as Bags",
+        "Why Winter Weather Controls Tangerine Prices"
+      ],
+      "dropped": []
+    }
+  ],
+  "output": [
+    {
+      "level": "kinder",
+      "title": "TOP NEWS KINDER",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-11-23/TopNews_Kinder_2026-11-23.pdf",
+      "pages": 6,
+      "expected_pages": 6,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 4,
+        "article_no": 3,
+        "title": "Where Do Frogs Go in Winter?",
+        "photo": "assets/kinder/1c5fee674395.jpg",
+        "score": 0.7697,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 4,
+      "found": 4,
+      "quota_status": "ok"
+    },
+    {
+      "level": "kids",
+      "title": "TOP NEWS KIDS",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-11-23/TopNews_Kids_2026-11-23.pdf",
+      "pages": 8,
+      "expected_pages": 8,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 4,
+        "article_no": 3,
+        "title": "Winter Festivals Around the World",
+        "photo": "assets/kids/29695dda8675.jpg",
+        "score": 0.8766,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 6,
+      "found": 6,
+      "quota_status": "ok"
+    },
+    {
+      "level": "junior",
+      "title": "TOP NEWS JUNIOR",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-11-23/TopNews_Junior_2026-11-23.pdf",
+      "pages": 10,
+      "expected_pages": 10,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 8,
+        "article_no": 7,
+        "title": "Why Winter Air Gets So Dirty",
+        "photo": "assets/junior/27ad6a79926f.jpg",
+        "score": 0.8432,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 8,
+      "found": 8,
+      "quota_status": "ok"
+    },
+    {
+      "level": "times",
+      "title": "TOP NEWS TIMES",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-11-23/TopNews_Times_2026-11-23.pdf",
+      "pages": 12,
+      "expected_pages": 12,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 7,
+        "article_no": 6,
+        "title": "When Ambulances Cannot Find an Open ER",
+        "photo": "assets/times/39ef7e6a7f98.jpg",
+        "score": 0.8529,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 10,
+      "found": 10,
+      "quota_status": "ok"
+    }
+  ]
+}
