@@ -1,0 +1,213 @@
+{
+  "week_monday": "2026-12-07",
+  "week_range": [
+    "2026-12-07",
+    "2026-12-13"
+  ],
+  "generated_at": "2026-12-22T07:04:39",
+  "excluded_levels": [
+    "junior_m"
+  ],
+  "cover_layouts": {
+    "kinder": "feature",
+    "kids": "feature",
+    "junior": "feature",
+    "times": "feature"
+  },
+  "photo_scores": {
+    "assets/times/c93b210ad413.jpg": 0.9004,
+    "assets/times/be8dc2a57fb0.jpg": 0.8762,
+    "assets/kids/03e3f9396d6b.jpg": 0.8265,
+    "assets/times/b3e28d4d0891.jpg": 0.7968,
+    "assets/times/c47609a9e4b9.jpg": 0.7619,
+    "assets/junior/d04304d620f4.jpg": 0.7378,
+    "assets/kids/f4d9ee4df54f.jpg": 0.7249,
+    "assets/kinder/27e1387b5fcf.jpg": 0.7038,
+    "assets/kids/6cc4841f2d3e.jpg": 0.7024,
+    "assets/junior/bc1622ad1520.jpg": 0.6815,
+    "assets/kinder/ca2123b1be4f.jpg": 0.6742,
+    "assets/junior/ce541f7b915a.jpg": 0.6666,
+    "assets/times/076fd10ee79d.jpg": 0.6504,
+    "assets/kids/6d40f9522fa1.jpg": 0.6483,
+    "assets/junior/661714c76add.jpg": 0.6461,
+    "assets/times/1cc29316797d.jpg": 0.6384,
+    "assets/times/934829cf96bc.jpg": 0.5811,
+    "assets/junior/775d4cc18c3f.jpg": 0.5512,
+    "assets/kids/5de60d694fe2.jpg": 0.5505,
+    "assets/times/9936e0f5f794.jpg": 0.5504,
+    "assets/times/1db1aa289fc8.jpg": 0.512,
+    "assets/kids/297dbc52a05b.jpg": 0.4799,
+    "assets/times/f8360bcfb065.jpg": 0.4618,
+    "assets/kinder/f5df2e89ad06.jpg": 0.4571,
+    "assets/junior/9b489e470ab5.jpg": 0.4537,
+    "assets/junior/8d1eaa027daa.jpg": 0.4212,
+    "assets/kinder/865f0d8d44b0.jpg": 0.2518,
+    "assets/junior/04c98dee5e16.jpg": 0.2123
+  },
+  "format": {
+    "name": "tabloid",
+    "width_mm": 279,
+    "height_mm": 432,
+    "margin_mm": 13
+  },
+  "validation": [
+    {
+      "level": "kinder",
+      "title": "TOP NEWS KINDER",
+      "quota": 4,
+      "found": 4,
+      "status": "ok",
+      "message": "규정 충족 (4/4)",
+      "selected": [
+        "Why Do Carrots Grow Underground?",
+        "How Do Icicles Grow?",
+        "Why Does a Turtle Have a Shell?",
+        "Why Do Owls Stay Up at Night?"
+      ],
+      "dropped": []
+    },
+    {
+      "level": "kids",
+      "title": "TOP NEWS KIDS",
+      "quota": 6,
+      "found": 6,
+      "status": "ok",
+      "message": "규정 충족 (6/6)",
+      "selected": [
+        "How Much Water Do You Need Each Day?",
+        "Winter Snacks From Around the World",
+        "Where Does Road Salt Go?",
+        "How Does a Thermos Keep Water Warm?",
+        "Why Are Reindeer Noses So Warm?",
+        "Why Does the Sky Glow at Night?"
+      ],
+      "dropped": []
+    },
+    {
+      "level": "junior",
+      "title": "TOP NEWS JUNIOR",
+      "quota": 8,
+      "found": 8,
+      "status": "ok",
+      "message": "규정 충족 (8/8)",
+      "selected": [
+        "Why More Fans Are Watching Women's Football",
+        "Climbers Clean Up Mount Everest",
+        "Subtitles or Dubbing: Which Do You Prefer?",
+        "Why Winter Is Hard on Vitamin D",
+        "Passkeys Are Here to Replace Passwords",
+        "Big Money in Rare Sneakers",
+        "Old Jackets Give Up Their Feathers Again",
+        "Mobile Libraries Bring Books to Rural Villages"
+      ],
+      "dropped": []
+    },
+    {
+      "level": "times",
+      "title": "TOP NEWS TIMES",
+      "quota": 10,
+      "found": 10,
+      "status": "ok",
+      "message": "규정 충족 (10/10)",
+      "selected": [
+        "Poor Cocoa Harvests Drive Up Chocolate Prices",
+        "Why Some Kindergartens Have Moved Outside",
+        "New Running Shoes Are Changing Marathon Records",
+        "Drought Pushes Olive Oil Prices Higher",
+        "The Search for Stolen Masterpieces",
+        "Postal Workers Check on Elderly Living Alone",
+        "Venice's Flood Barriers Face a Rising Challenge",
+        "Fighting Dengue With More Mosquitoes",
+        "Turning Seawater Into Safe Drinking Water",
+        "Ski Resorts Turn to Artificial Snow"
+      ],
+      "dropped": []
+    }
+  ],
+  "output": [
+    {
+      "level": "kinder",
+      "title": "TOP NEWS KINDER",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-12-07/TopNews_Kinder_2026-12-07.pdf",
+      "pages": 6,
+      "expected_pages": 6,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 3,
+        "article_no": 2,
+        "title": "How Do Icicles Grow?",
+        "photo": "assets/kinder/27e1387b5fcf.jpg",
+        "score": 0.7038,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 4,
+      "found": 4,
+      "quota_status": "ok"
+    },
+    {
+      "level": "kids",
+      "title": "TOP NEWS KIDS",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-12-07/TopNews_Kids_2026-12-07.pdf",
+      "pages": 8,
+      "expected_pages": 8,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 3,
+        "article_no": 2,
+        "title": "Winter Snacks From Around the World",
+        "photo": "assets/kids/03e3f9396d6b.jpg",
+        "score": 0.8265,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 6,
+      "found": 6,
+      "quota_status": "ok"
+    },
+    {
+      "level": "junior",
+      "title": "TOP NEWS JUNIOR",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-12-07/TopNews_Junior_2026-12-07.pdf",
+      "pages": 10,
+      "expected_pages": 10,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 5,
+        "article_no": 4,
+        "title": "Why Winter Is Hard on Vitamin D",
+        "photo": "assets/junior/d04304d620f4.jpg",
+        "score": 0.7378,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 8,
+      "found": 8,
+      "quota_status": "ok"
+    },
+    {
+      "level": "times",
+      "title": "TOP NEWS TIMES",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-12-07/TopNews_Times_2026-12-07.pdf",
+      "pages": 12,
+      "expected_pages": 12,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 4,
+        "article_no": 3,
+        "title": "New Running Shoes Are Changing Marathon Records",
+        "photo": "assets/times/be8dc2a57fb0.jpg",
+        "score": 0.8762,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 10,
+      "found": 10,
+      "quota_status": "ok"
+    }
+  ]
+}
