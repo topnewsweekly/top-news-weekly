@@ -6,7 +6,7 @@
         "2026-12-14",
         "2026-12-20"
       ],
-      "generated_at": "2026-12-22T07:35:47",
+      "generated_at": "2026-12-22T07:40:50",
       "format": {
         "name": "tabloid",
         "width_mm": 279,
@@ -55,12 +55,12 @@
           "name": "TopNews_Times_2026-12-14.pdf",
           "media": "TOP NEWS TIMES",
           "level": "times",
-          "pages": 11,
-          "articles": 9,
+          "pages": 12,
+          "articles": 10,
           "quota": 10,
-          "found": 9,
-          "quota_status": "short",
-          "size_kb": 1553
+          "found": 10,
+          "quota_status": "ok",
+          "size_kb": 1766
         }
       ]
     },

@@ -4,7 +4,7 @@
     "2026-12-14",
     "2026-12-20"
   ],
-  "generated_at": "2026-12-22T07:35:47",
+  "generated_at": "2026-12-22T07:40:50",
   "excluded_levels": [
     "junior_m"
   ],
@@ -23,6 +23,7 @@
     "assets/junior/fa8993fe9c19.jpg": 0.8254,
     "assets/junior/40c7307f8d83.jpg": 0.8201,
     "assets/times/44c91e26d488.jpg": 0.8151,
+    "assets/times/575eb4fce3be.jpg": 0.8103,
     "assets/kids/3ccfebd320ab.jpg": 0.767,
     "assets/kids/4d8b0ab3ca1d.jpg": 0.7314,
     "assets/kids/a0edfed23e77.jpg": 0.723,
@@ -105,10 +106,11 @@
       "level": "times",
       "title": "TOP NEWS TIMES",
       "quota": 10,
-      "found": 9,
-      "status": "short",
-      "message": "부족 1건 — 9/10건으로 조판",
+      "found": 10,
+      "status": "ok",
+      "message": "규정 충족 (10/10)",
       "selected": [
+        "Solar Panels Find a New Home on Water",
         "Rwanda's Drones Deliver Blood to Save Lives",
         "Countries That Teach Chess in School",
         "Craftspeople Bring Notre-Dame Back to Life",
@@ -190,12 +192,12 @@
       "level": "times",
       "title": "TOP NEWS TIMES",
       "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-12-14/TopNews_Times_2026-12-14.pdf",
-      "pages": 11,
-      "expected_pages": 11,
+      "pages": 12,
+      "expected_pages": 12,
       "cover": "feature",
       "cover_feature": {
-        "page": 9,
-        "article_no": 8,
+        "page": 10,
+        "article_no": 9,
         "title": "Divers Work to Restore the World's Coral Reefs",
         "photo": "assets/times/1570588a6ad7.jpg",
         "score": 0.9109,
@@ -204,8 +206,8 @@
       "photos_missing": 0,
       "error": null,
       "quota": 10,
-      "found": 9,
-      "quota_status": "short"
+      "found": 10,
+      "quota_status": "ok"
     }
   ]
 }
