@@ -1,0 +1,211 @@
+{
+  "week_monday": "2026-12-14",
+  "week_range": [
+    "2026-12-14",
+    "2026-12-20"
+  ],
+  "generated_at": "2026-12-22T07:35:47",
+  "excluded_levels": [
+    "junior_m"
+  ],
+  "cover_layouts": {
+    "kinder": "feature",
+    "kids": "feature",
+    "junior": "feature",
+    "times": "feature"
+  },
+  "photo_scores": {
+    "assets/times/1570588a6ad7.jpg": 0.9109,
+    "assets/kids/38850b3bce27.jpg": 0.8808,
+    "assets/junior/25bfbc6c9013.jpg": 0.8694,
+    "assets/junior/6809c23d4652.jpg": 0.8615,
+    "assets/times/3c4c257c9373.jpg": 0.8255,
+    "assets/junior/fa8993fe9c19.jpg": 0.8254,
+    "assets/junior/40c7307f8d83.jpg": 0.8201,
+    "assets/times/44c91e26d488.jpg": 0.8151,
+    "assets/kids/3ccfebd320ab.jpg": 0.767,
+    "assets/kids/4d8b0ab3ca1d.jpg": 0.7314,
+    "assets/kids/a0edfed23e77.jpg": 0.723,
+    "assets/times/3ad9fec3abce.jpg": 0.7095,
+    "assets/junior/e719f815ea2e.jpg": 0.7084,
+    "assets/kinder/cebec387dfc0.jpg": 0.6873,
+    "assets/times/05bca9eef428.jpg": 0.66,
+    "assets/kids/29f6c0520f5d.jpg": 0.6351,
+    "assets/junior/312b6c60778b.jpg": 0.6264,
+    "assets/kinder/8ab9a0b21a16.jpg": 0.6075,
+    "assets/kids/124104bd0a32.jpg": 0.5875,
+    "assets/times/ef077f04ddfc.jpg": 0.5776,
+    "assets/junior/bc23dcb2af4e.jpg": 0.5582,
+    "assets/times/28dec3de1845.jpg": 0.5572,
+    "assets/junior/442365b342c0.jpg": 0.4298,
+    "assets/times/9733056e8c87.jpg": 0.4289,
+    "assets/times/67a7556312a3.jpg": 0.2384,
+    "assets/kinder/e90daa819281.jpg": 0.1456,
+    "assets/kinder/421fd8e25e0a.jpg": 0.0913
+  },
+  "format": {
+    "name": "tabloid",
+    "width_mm": 279,
+    "height_mm": 432,
+    "margin_mm": 13
+  },
+  "validation": [
+    {
+      "level": "kinder",
+      "title": "TOP NEWS KINDER",
+      "quota": 4,
+      "found": 4,
+      "status": "ok",
+      "message": "규정 충족 (4/4)",
+      "selected": [
+        "Why Does a Candle Flame Move?",
+        "Why Does a Snowman Melt So Slowly?",
+        "Chipmunks Can Store Food in Their Cheeks!",
+        "Why Do Deer Lose Their Antlers?"
+      ],
+      "dropped": []
+    },
+    {
+      "level": "kids",
+      "title": "TOP NEWS KIDS",
+      "quota": 6,
+      "found": 6,
+      "status": "ok",
+      "message": "규정 충족 (6/6)",
+      "selected": [
+        "Why Does Your Body Make You Sneeze?",
+        "Where Do Christmas Trees Go After Christmas?",
+        "Reading With Your Fingertips: How Braille Works",
+        "Santa Has Many Names Around the World",
+        "Why Do Ice Skates Slide So Easily?",
+        "How Fish Stay Alive Under Frozen Lakes"
+      ],
+      "dropped": []
+    },
+    {
+      "level": "junior",
+      "title": "TOP NEWS JUNIOR",
+      "quota": 8,
+      "found": 8,
+      "status": "ok",
+      "message": "규정 충족 (8/8)",
+      "selected": [
+        "Are School Lunch Breaks Too Short?",
+        "Board Games Are Making a Big Comeback",
+        "Santa's Village Draws Crowds All Year",
+        "Why Fresh Air Matters in Winter Classrooms",
+        "Why Some Families Borrow Toys Instead of Buying",
+        "Robot Guide Dogs Help People Find Their Way",
+        "Can Shiny Gift Wrap Be Recycled?",
+        "Why Blood Donations Drop Every Winter"
+      ],
+      "dropped": []
+    },
+    {
+      "level": "times",
+      "title": "TOP NEWS TIMES",
+      "quota": 10,
+      "found": 9,
+      "status": "short",
+      "message": "부족 1건 — 9/10건으로 조판",
+      "selected": [
+        "Rwanda's Drones Deliver Blood to Save Lives",
+        "Countries That Teach Chess in School",
+        "Craftspeople Bring Notre-Dame Back to Life",
+        "Cameras Replace Line Judges in Tennis",
+        "Companies Test the Four-Day Work Week",
+        "Madagascar's Vanilla Prices Keep Swinging",
+        "Indonesia Moves Its Capital Away From Sinking Jakarta",
+        "Divers Work to Restore the World's Coral Reefs",
+        "Why Toy Companies Are Targeting Adults"
+      ],
+      "dropped": []
+    }
+  ],
+  "output": [
+    {
+      "level": "kinder",
+      "title": "TOP NEWS KINDER",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-12-14/TopNews_Kinder_2026-12-14.pdf",
+      "pages": 6,
+      "expected_pages": 6,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 3,
+        "article_no": 2,
+        "title": "Why Does a Snowman Melt So Slowly?",
+        "photo": "assets/kinder/cebec387dfc0.jpg",
+        "score": 0.6873,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 4,
+      "found": 4,
+      "quota_status": "ok"
+    },
+    {
+      "level": "kids",
+      "title": "TOP NEWS KIDS",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-12-14/TopNews_Kids_2026-12-14.pdf",
+      "pages": 8,
+      "expected_pages": 8,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 7,
+        "article_no": 6,
+        "title": "How Fish Stay Alive Under Frozen Lakes",
+        "photo": "assets/kids/38850b3bce27.jpg",
+        "score": 0.8808,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 6,
+      "found": 6,
+      "quota_status": "ok"
+    },
+    {
+      "level": "junior",
+      "title": "TOP NEWS JUNIOR",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-12-14/TopNews_Junior_2026-12-14.pdf",
+      "pages": 10,
+      "expected_pages": 10,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 6,
+        "article_no": 5,
+        "title": "Why Some Families Borrow Toys Instead of Buying",
+        "photo": "assets/junior/6809c23d4652.jpg",
+        "score": 0.8615,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 8,
+      "found": 8,
+      "quota_status": "ok"
+    },
+    {
+      "level": "times",
+      "title": "TOP NEWS TIMES",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-12-14/TopNews_Times_2026-12-14.pdf",
+      "pages": 11,
+      "expected_pages": 11,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 9,
+        "article_no": 8,
+        "title": "Divers Work to Restore the World's Coral Reefs",
+        "photo": "assets/times/1570588a6ad7.jpg",
+        "score": 0.9109,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 10,
+      "found": 9,
+      "quota_status": "short"
+    }
+  ]
+}

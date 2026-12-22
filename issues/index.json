@@ -1,6 +1,70 @@
 {
   "issues": [
     {
+      "week": "2026-12-14",
+      "week_range": [
+        "2026-12-14",
+        "2026-12-20"
+      ],
+      "generated_at": "2026-12-22T07:35:47",
+      "format": {
+        "name": "tabloid",
+        "width_mm": 279,
+        "height_mm": 432,
+        "margin_mm": 13
+      },
+      "files": [
+        {
+          "file": "issues/2026-12-14/TopNews_Kinder_2026-12-14.pdf",
+          "name": "TopNews_Kinder_2026-12-14.pdf",
+          "media": "TOP NEWS KINDER",
+          "level": "kinder",
+          "pages": 6,
+          "articles": 4,
+          "quota": 4,
+          "found": 4,
+          "quota_status": "ok",
+          "size_kb": 407
+        },
+        {
+          "file": "issues/2026-12-14/TopNews_Kids_2026-12-14.pdf",
+          "name": "TopNews_Kids_2026-12-14.pdf",
+          "media": "TOP NEWS KIDS",
+          "level": "kids",
+          "pages": 8,
+          "articles": 6,
+          "quota": 6,
+          "found": 6,
+          "quota_status": "ok",
+          "size_kb": 1028
+        },
+        {
+          "file": "issues/2026-12-14/TopNews_Junior_2026-12-14.pdf",
+          "name": "TopNews_Junior_2026-12-14.pdf",
+          "media": "TOP NEWS JUNIOR",
+          "level": "junior",
+          "pages": 10,
+          "articles": 8,
+          "quota": 8,
+          "found": 8,
+          "quota_status": "ok",
+          "size_kb": 1425
+        },
+        {
+          "file": "issues/2026-12-14/TopNews_Times_2026-12-14.pdf",
+          "name": "TopNews_Times_2026-12-14.pdf",
+          "media": "TOP NEWS TIMES",
+          "level": "times",
+          "pages": 11,
+          "articles": 9,
+          "quota": 10,
+          "found": 9,
+          "quota_status": "short",
+          "size_kb": 1553
+        }
+      ]
+    },
+    {
       "week": "2026-12-07",
       "week_range": [
         "2026-12-07",
@@ -433,70 +497,6 @@
           "found": 10,
           "quota_status": "ok",
           "size_kb": 2059
-        }
-      ]
-    },
-    {
-      "week": "2026-09-14",
-      "week_range": [
-        "2026-09-14",
-        "2026-09-20"
-      ],
-      "generated_at": "2026-09-14T01:22:29",
-      "format": {
-        "name": "tabloid",
-        "width_mm": 279,
-        "height_mm": 432,
-        "margin_mm": 13
-      },
-      "files": [
-        {
-          "file": "issues/2026-09-14/TopNews_Kinder_2026-09-14.pdf",
-          "name": "TopNews_Kinder_2026-09-14.pdf",
-          "media": "TOP NEWS KINDER",
-          "level": "kinder",
-          "pages": 6,
-          "articles": 4,
-          "quota": 4,
-          "found": 4,
-          "quota_status": "ok",
-          "size_kb": 712
-        },
-        {
-          "file": "issues/2026-09-14/TopNews_Kids_2026-09-14.pdf",
-          "name": "TopNews_Kids_2026-09-14.pdf",
-          "media": "TOP NEWS KIDS",
-          "level": "kids",
-          "pages": 8,
-          "articles": 6,
-          "quota": 6,
-          "found": 6,
-          "quota_status": "ok",
-          "size_kb": 961
-        },
-        {
-          "file": "issues/2026-09-14/TopNews_Junior_2026-09-14.pdf",
-          "name": "TopNews_Junior_2026-09-14.pdf",
-          "media": "TOP NEWS JUNIOR",
-          "level": "junior",
-          "pages": 10,
-          "articles": 8,
-          "quota": 8,
-          "found": 8,
-          "quota_status": "ok",
-          "size_kb": 1206
-        },
-        {
-          "file": "issues/2026-09-14/TopNews_Times_2026-09-14.pdf",
-          "name": "TopNews_Times_2026-09-14.pdf",
-          "media": "TOP NEWS TIMES",
-          "level": "times",
-          "pages": 12,
-          "articles": 10,
-          "quota": 10,
-          "found": 10,
-          "quota_status": "ok",
-          "size_kb": 1771
         }
       ]
     }
