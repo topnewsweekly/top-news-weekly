@@ -4,7 +4,7 @@
     "2026-12-28",
     "2027-01-03"
   ],
-  "generated_at": "2026-12-31T10:13:33",
+  "generated_at": "2026-12-31T10:16:57",
   "excluded_levels": [
     "junior_m"
   ],
@@ -17,6 +17,7 @@
   "photo_scores": {
     "assets/junior/847ce1e56f6c.jpg": 0.8728,
     "assets/kinder/29d4ddcec2e2.jpg": 0.8198,
+    "assets/times/61404b78fc46.jpg": 0.7946,
     "assets/kinder/58c27143d412.jpg": 0.7529,
     "assets/junior/65165c1a2cc7.jpg": 0.717,
     "assets/kids/1df84c522235.jpg": 0.6965,
@@ -28,6 +29,7 @@
     "assets/times/88ea114bd711.jpg": 0.6534,
     "assets/kids/479147c733f4.jpg": 0.6254,
     "assets/kids/411fb6fb376e.jpg": 0.6065,
+    "assets/times/e72970ce9df5.jpg": 0.6036,
     "assets/kinder/acfee32a1058.jpg": 0.5836,
     "assets/times/2953d0283eb6.jpg": 0.5787,
     "assets/junior/1b0591d4e04e.jpg": 0.5256,
@@ -100,10 +102,12 @@
       "level": "times",
       "title": "TOP NEWS TIMES",
       "quota": 10,
-      "found": 8,
-      "status": "short",
-      "message": "부족 2건 — 8/10건으로 조판",
+      "found": 10,
+      "status": "ok",
+      "message": "규정 충족 (10/10)",
       "selected": [
+        "America Tears Down Its River Dams",
+        "Community Fridges Bring Neighbors Together",
         "A Fungus Threatening the World's Banana Farms",
         "Mobile Clinics Bring Free Glasses to India",
         "Some Students Ride Boats to School",
@@ -184,22 +188,22 @@
       "level": "times",
       "title": "TOP NEWS TIMES",
       "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2026-12-28/TopNews_Times_2026-12-28.pdf",
-      "pages": 10,
-      "expected_pages": 10,
+      "pages": 12,
+      "expected_pages": 12,
       "cover": "feature",
       "cover_feature": {
-        "page": 6,
-        "article_no": 5,
-        "title": "Digital Maps Bring Palmyra Back to Life",
-        "photo": "assets/times/1e57b47155da.jpg",
-        "score": 0.6679,
+        "page": 3,
+        "article_no": 2,
+        "title": "Community Fridges Bring Neighbors Together",
+        "photo": "assets/times/61404b78fc46.jpg",
+        "score": 0.7946,
         "forced": false
       },
       "photos_missing": 3,
       "error": null,
       "quota": 10,
-      "found": 8,
-      "quota_status": "short"
+      "found": 10,
+      "quota_status": "ok"
     }
   ]
 }
