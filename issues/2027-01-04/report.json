@@ -1,0 +1,143 @@
+{
+  "week_monday": "2027-01-04",
+  "week_range": [
+    "2027-01-04",
+    "2027-01-10"
+  ],
+  "generated_at": "2026-12-31T10:25:35",
+  "excluded_levels": [
+    "junior_m"
+  ],
+  "cover_layouts": {
+    "kinder": "feature",
+    "kids": "feature",
+    "junior": "feature",
+    "times": "feature"
+  },
+  "photo_scores": {
+    "assets/kinder/ab26bab1724c.jpg": 0.6976,
+    "assets/kids/424a9caab88f.jpg": 0.6735,
+    "assets/kinder/99a28dfac85d.jpg": 0.6126,
+    "assets/kinder/05289727f4c4.jpg": 0.571,
+    "assets/kinder/b11cf2ac3dcf.jpg": 0.4948
+  },
+  "format": {
+    "name": "tabloid",
+    "width_mm": 279,
+    "height_mm": 432,
+    "margin_mm": 13
+  },
+  "validation": [
+    {
+      "level": "kinder",
+      "title": "TOP NEWS KINDER",
+      "quota": 4,
+      "found": 4,
+      "status": "ok",
+      "message": "규정 충족 (4/4)",
+      "selected": [
+        "How Do Bean Sprouts Grow?",
+        "Why Does Snow Make a Crunchy Sound?",
+        "Why Is a Fox's Tail So Fluffy?",
+        "Dolphins Call Their Friends by Name!"
+      ],
+      "dropped": []
+    },
+    {
+      "level": "kids",
+      "title": "TOP NEWS KIDS",
+      "quota": 6,
+      "found": 1,
+      "status": "short",
+      "message": "부족 5건 — 1/6건으로 조판",
+      "selected": [
+        "Why Do Lakes Freeze From the Top?"
+      ],
+      "dropped": []
+    },
+    {
+      "level": "junior",
+      "title": "TOP NEWS JUNIOR",
+      "quota": 8,
+      "found": 0,
+      "status": "empty",
+      "message": "수집 0건 — 지면 생성 불가 (규정 8)",
+      "selected": [],
+      "dropped": []
+    },
+    {
+      "level": "times",
+      "title": "TOP NEWS TIMES",
+      "quota": 10,
+      "found": 0,
+      "status": "empty",
+      "message": "수집 0건 — 지면 생성 불가 (규정 10)",
+      "selected": [],
+      "dropped": []
+    }
+  ],
+  "output": [
+    {
+      "level": "junior",
+      "title": "TOP NEWS JUNIOR",
+      "pdf": null,
+      "pages": 0,
+      "error": "기사 0건 — 지면 생성 생략",
+      "quota": 8,
+      "found": 0,
+      "quota_status": "empty"
+    },
+    {
+      "level": "times",
+      "title": "TOP NEWS TIMES",
+      "pdf": null,
+      "pages": 0,
+      "error": "기사 0건 — 지면 생성 생략",
+      "quota": 10,
+      "found": 0,
+      "quota_status": "empty"
+    },
+    {
+      "level": "kinder",
+      "title": "TOP NEWS KINDER",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2027-01-04/TopNews_Kinder_2027-01-04.pdf",
+      "pages": 6,
+      "expected_pages": 6,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 5,
+        "article_no": 4,
+        "title": "Dolphins Call Their Friends by Name!",
+        "photo": "assets/kinder/ab26bab1724c.jpg",
+        "score": 0.6976,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 4,
+      "found": 4,
+      "quota_status": "ok"
+    },
+    {
+      "level": "kids",
+      "title": "TOP NEWS KIDS",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2027-01-04/TopNews_Kids_2027-01-04.pdf",
+      "pages": 3,
+      "expected_pages": 3,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 2,
+        "article_no": 1,
+        "title": "Why Do Lakes Freeze From the Top?",
+        "photo": "assets/kids/424a9caab88f.jpg",
+        "score": 0.6735,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 6,
+      "found": 1,
+      "quota_status": "short"
+    }
+  ]
+}
