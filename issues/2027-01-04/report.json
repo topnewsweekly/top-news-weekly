@@ -4,7 +4,7 @@
     "2027-01-04",
     "2027-01-10"
   ],
-  "generated_at": "2026-12-31T10:25:35",
+  "generated_at": "2027-01-02T09:24:59",
   "excluded_levels": [
     "junior_m"
   ],
@@ -15,11 +15,34 @@
     "times": "feature"
   },
   "photo_scores": {
+    "assets/kids/759b6162bd85.jpg": 0.9708,
+    "assets/times/406a28fbe62b.jpg": 0.8963,
+    "assets/times/dfd194995a09.jpg": 0.8155,
+    "assets/times/e66207f5f7d6.jpg": 0.7904,
+    "assets/kids/4d13768cbcd1.jpg": 0.7124,
+    "assets/times/0ef20917308b.jpg": 0.7071,
+    "assets/times/1ae6b045da25.jpg": 0.7046,
+    "assets/junior/149d382d9dae.jpg": 0.6989,
     "assets/kinder/ab26bab1724c.jpg": 0.6976,
+    "assets/times/a16ff53504b7.jpg": 0.6914,
+    "assets/junior/6659bb720854.jpg": 0.6906,
+    "assets/kids/91dd6f914054.jpg": 0.6821,
     "assets/kids/424a9caab88f.jpg": 0.6735,
+    "assets/times/b8339a0cae5d.jpg": 0.6659,
+    "assets/junior/6eb6e5d3b2be.jpg": 0.6493,
+    "assets/kids/f0e1d8499a15.jpg": 0.6448,
+    "assets/junior/cd90445aed63.jpg": 0.6438,
+    "assets/times/016644a426a8.jpg": 0.6169,
     "assets/kinder/99a28dfac85d.jpg": 0.6126,
     "assets/kinder/05289727f4c4.jpg": 0.571,
-    "assets/kinder/b11cf2ac3dcf.jpg": 0.4948
+    "assets/junior/1058c03266c8.jpg": 0.5655,
+    "assets/junior/856d59870862.jpg": 0.5186,
+    "assets/kids/b7601bcd288c.jpg": 0.5119,
+    "assets/kinder/b11cf2ac3dcf.jpg": 0.4948,
+    "assets/junior/ba3630bebdec.jpg": 0.4432,
+    "assets/times/52bc4271ccea.jpg": 0.4207,
+    "assets/junior/5c6cea2415ea.jpg": 0.4141,
+    "assets/times/38844492e164.jpg": 0.414
   },
   "format": {
     "name": "tabloid",
@@ -47,11 +70,16 @@
       "level": "kids",
       "title": "TOP NEWS KIDS",
       "quota": 6,
-      "found": 1,
-      "status": "short",
-      "message": "부족 5건 — 1/6건으로 조판",
+      "found": 6,
+      "status": "ok",
+      "message": "규정 충족 (6/6)",
       "selected": [
-        "Why Do Lakes Freeze From the Top?"
+        "Why Do Lakes Freeze From the Top?",
+        "How Did the Twelve Zodiac Animals Get Chosen?",
+        "Why Does Your Nose Get Blocked?",
+        "Why Woodpeckers Never Get Headaches",
+        "How Does Your Phone Feel Your Touch?",
+        "A Hospital That Fixes Broken Toys"
       ],
       "dropped": []
     },
@@ -59,44 +87,44 @@
       "level": "junior",
       "title": "TOP NEWS JUNIOR",
       "quota": 8,
-      "found": 0,
-      "status": "empty",
-      "message": "수집 0건 — 지면 생성 불가 (규정 8)",
-      "selected": [],
+      "found": 8,
+      "status": "ok",
+      "message": "규정 충족 (8/8)",
+      "selected": [
+        "Neighbors Clear Snow Together on Cold Days",
+        "Students Read Classics Through Comic Books",
+        "Why Curlers Sweep the Ice So Hard",
+        "Going to School in Extreme Cold",
+        "Why January Is Big for Gym Memberships",
+        "Why Holiday Sleep Habits Go Wrong",
+        "Mudflats Give Migratory Birds a Winter Rest",
+        "Robots on Wheels Deliver Food on Campus"
+      ],
       "dropped": []
     },
     {
       "level": "times",
       "title": "TOP NEWS TIMES",
       "quota": 10,
-      "found": 0,
-      "status": "empty",
-      "message": "수집 0건 — 지면 생성 불가 (규정 10)",
-      "selected": [],
+      "found": 10,
+      "status": "ok",
+      "message": "규정 충족 (10/10)",
+      "selected": [
+        "The Long, Costly Journey of a Frozen Tuna",
+        "US High Schools Push Back the Morning Bell",
+        "Warmer Winters Put Dog Sledding at Risk",
+        "Canada Keeps a Secret Maple Syrup Reserve",
+        "Libraries Work to Save Handwritten Music Scores",
+        "Cities Work to Remove Lead from Tap Water",
+        "Rural Areas Struggle to Find Volunteer Firefighters",
+        "A Frozen Vault That Protects the World's Seeds",
+        "Iceland Turns Volcanic Heat Into Clean Power",
+        "Cargo Ships Reroute to Protect Migrating Whales"
+      ],
       "dropped": []
     }
   ],
   "output": [
-    {
-      "level": "junior",
-      "title": "TOP NEWS JUNIOR",
-      "pdf": null,
-      "pages": 0,
-      "error": "기사 0건 — 지면 생성 생략",
-      "quota": 8,
-      "found": 0,
-      "quota_status": "empty"
-    },
-    {
-      "level": "times",
-      "title": "TOP NEWS TIMES",
-      "pdf": null,
-      "pages": 0,
-      "error": "기사 0건 — 지면 생성 생략",
-      "quota": 10,
-      "found": 0,
-      "quota_status": "empty"
-    },
     {
       "level": "kinder",
       "title": "TOP NEWS KINDER",
@@ -122,22 +150,64 @@
       "level": "kids",
       "title": "TOP NEWS KIDS",
       "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2027-01-04/TopNews_Kids_2027-01-04.pdf",
-      "pages": 3,
-      "expected_pages": 3,
+      "pages": 8,
+      "expected_pages": 8,
       "cover": "feature",
       "cover_feature": {
-        "page": 2,
-        "article_no": 1,
-        "title": "Why Do Lakes Freeze From the Top?",
-        "photo": "assets/kids/424a9caab88f.jpg",
-        "score": 0.6735,
+        "page": 3,
+        "article_no": 2,
+        "title": "How Did the Twelve Zodiac Animals Get Chosen?",
+        "photo": "assets/kids/759b6162bd85.jpg",
+        "score": 0.9708,
         "forced": false
       },
       "photos_missing": 0,
       "error": null,
       "quota": 6,
-      "found": 1,
-      "quota_status": "short"
+      "found": 6,
+      "quota_status": "ok"
+    },
+    {
+      "level": "junior",
+      "title": "TOP NEWS JUNIOR",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2027-01-04/TopNews_Junior_2027-01-04.pdf",
+      "pages": 10,
+      "expected_pages": 10,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 6,
+        "article_no": 5,
+        "title": "Why January Is Big for Gym Memberships",
+        "photo": "assets/junior/149d382d9dae.jpg",
+        "score": 0.6989,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 8,
+      "found": 8,
+      "quota_status": "ok"
+    },
+    {
+      "level": "times",
+      "title": "TOP NEWS TIMES",
+      "pdf": "/home/runner/work/top-news-weekly/top-news-weekly/builder/dist/2027-01-04/TopNews_Times_2027-01-04.pdf",
+      "pages": 12,
+      "expected_pages": 12,
+      "cover": "feature",
+      "cover_feature": {
+        "page": 10,
+        "article_no": 9,
+        "title": "Iceland Turns Volcanic Heat Into Clean Power",
+        "photo": "assets/times/406a28fbe62b.jpg",
+        "score": 0.8963,
+        "forced": false
+      },
+      "photos_missing": 0,
+      "error": null,
+      "quota": 10,
+      "found": 10,
+      "quota_status": "ok"
     }
   ]
 }

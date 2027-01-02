@@ -6,7 +6,7 @@
         "2027-01-04",
         "2027-01-10"
       ],
-      "generated_at": "2026-12-31T10:25:35",
+      "generated_at": "2027-01-02T09:24:59",
       "format": {
         "name": "tabloid",
         "width_mm": 279,
@@ -31,12 +31,36 @@
           "name": "TopNews_Kids_2027-01-04.pdf",
           "media": "TOP NEWS KIDS",
           "level": "kids",
-          "pages": 3,
-          "articles": 1,
+          "pages": 8,
+          "articles": 6,
           "quota": 6,
-          "found": 1,
-          "quota_status": "short",
-          "size_kb": 220
+          "found": 6,
+          "quota_status": "ok",
+          "size_kb": 951
+        },
+        {
+          "file": "issues/2027-01-04/TopNews_Junior_2027-01-04.pdf",
+          "name": "TopNews_Junior_2027-01-04.pdf",
+          "media": "TOP NEWS JUNIOR",
+          "level": "junior",
+          "pages": 10,
+          "articles": 8,
+          "quota": 8,
+          "found": 8,
+          "quota_status": "ok",
+          "size_kb": 1392
+        },
+        {
+          "file": "issues/2027-01-04/TopNews_Times_2027-01-04.pdf",
+          "name": "TopNews_Times_2027-01-04.pdf",
+          "media": "TOP NEWS TIMES",
+          "level": "times",
+          "pages": 12,
+          "articles": 10,
+          "quota": 10,
+          "found": 10,
+          "quota_status": "ok",
+          "size_kb": 1850
         }
       ]
     },
